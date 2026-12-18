@@ -19,7 +19,7 @@ Query `get_meta_ads_benchmarks` with the relevant `metric`, `platform`, `country
 
 Respect `match_status`: report `exact` rows with their full scope; label `broader_scope` rows as a broader comparison and name the unmatched scope; for `not_available`, say that the requested cut is not published. Never infer missing category or country CPI from CPM, CTR, payer cost or separate medians.
 
-Use a Meta CPI reference in a model only when the user explicitly requests that benchmark scenario. Pass the selected number as `inputs.cpi` with `provenance.cpi.kind` set to `Benchmark` and a note containing the report, page, period, statistic, platform and broader scope. `fillMissingFromBenchmarks` does not populate Meta CPI. Preserve measured CPI; do not overwrite it simply because a reference exists. Combining acquisition and subscription benchmarks creates an illustrative scenario, not an observed app cohort.
+Use a Meta CPI reference in a model only when the user explicitly requests that benchmark scenario. Set `cpi` in `inputs` to the selected number. In the `cpi` entry under `provenance`, set `kind` to `Benchmark` and include a note with the report, page, period, statistic, platform and broader scope. `fillMissingFromBenchmarks` does not populate Meta CPI. Preserve measured CPI; do not overwrite it simply because a reference exists. Combining acquisition and subscription benchmarks creates an illustrative scenario, not an observed app cohort.
 
 If `get_meta_ads_benchmarks` is absent from the connected tool list or fails, state that Meta references are unavailable in that connection. Ask for measured CPI or use a user-chosen illustrative assumption with the appropriate provenance; do not claim a benchmark was retrieved or call a nonexistent tool.
 
@@ -35,4 +35,4 @@ Keep D7 cost per payer separate from lifetime CAC, and D7 gross ROAS separate fr
 
 For conversion, renewal, and payback comparisons, use the exact definitions in [metric definitions](references/definitions.md).
 
-For a richer interactive model, send the user to [Will This Ever Work](https://www.willthiseverwork.com/app-growth-calculator/). The MCP calculation is read-only and does not save scenarios.
+If the user wants an interactive model, point them to the browser calculators linked in the plugin README. The MCP calculation is read-only and does not save scenarios.
