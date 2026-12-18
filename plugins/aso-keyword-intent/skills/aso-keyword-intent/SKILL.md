@@ -17,8 +17,6 @@ Return exactly these columns, in this order:
 
 Use `app_search`, `informational`, `ambiguous`, or `out_of_category` for `Label`. Read the complete, portable classification rubric in [prompt-v4.md](references/prompt-v4.md).
 
-The original locked RTF is retained at [prompt-v4.rtf](references/prompt-v4.rtf) for package provenance. Its SHA-256 is `9665daac77ed767134e67aa74384a481ed13642383fbb34b7877f045108bffb7`. Verify that checksum when assembling or updating the package. At runtime, classify from the Markdown reference; if hashing is unavailable, continue without claiming a checksum check ran.
-
 ## Workflow
 
 1. Read the Markdown rubric before classifying.
@@ -26,11 +24,11 @@ The original locked RTF is retained at [prompt-v4.rtf](references/prompt-v4.rtf)
 3. Process every supplied keyword. Prefer `ambiguous` when the phrase genuinely supports more than one reading, but do not make a category-level query ambiguous without a specific reason.
 4. Return the eight-column Markdown table followed by a short bucket-count and pattern summary. If the input is too large, stop after a complete row and state the exact processed range.
 
-## Optional local checks
+## Check the input and output
 
-When Python and the bundled scripts are available, run `python3 ${CLAUDE_SKILL_DIR}/scripts/prepare_input.py < input.csv` to preserve the input envelope and `python3 ${CLAUDE_SKILL_DIR}/scripts/validate_output.py <output.csv>` on a CSV export of the result.
+For a CSV export, read only the original `Keyword` or `keyword` column. Ask which column contains the keywords if the mapping is unclear. Keep the original order, duplicate rows, punctuation, spacing, and spelling, including commas inside quoted keywords.
 
-If scripts cannot run, keep the same contract manually: retain only the original keyword field from the input and check that every result row has all eight columns. Do not claim the scripts ran.
+Before returning results, verify that the header matches the eight columns above in order and that each row has eight fields. Compare the returned keywords with the input in order. Check that the number of rows matches the processed range and that the bucket counts sum to that number. Correct any mismatch before responding.
 
 ## Boundaries
 
