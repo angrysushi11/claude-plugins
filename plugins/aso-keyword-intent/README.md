@@ -22,18 +22,21 @@ Paste your keyword list together with a one-line description of your app and any
 
 ## What is inside
 
-- The `aso-keyword-intent` skill with its v4 classification rubric in Markdown. The original locked RTF rubric is kept beside it for provenance and checksum verification.
-- Two optional helper scripts, `prepare_input.py` and `validate_output.py`. Where your Claude environment can run code, Claude may use them on a CSV you provide to keep only the keyword column and to check that the result has all eight columns. They read and write local files only and make no network requests.
+The `aso-keyword-intent` skill includes the full v4 classification rubric in Markdown. For CSV exports, it uses the keyword column and checks the column order, raw keywords, row counts and eight fields per result. These checks run as part of the instructions without installing or running local programs.
 
 ## Data and privacy
 
 The plugin is instructions only. It has no server, connector, account, database or telemetry, and it sends nothing to Will This Ever Work. Claude processes the keywords and app context you provide under your Claude account's terms and privacy settings. Share only information you are entitled to share.
 
-Privacy notice and support: https://www.willthiseverwork.com/plugins/privacy/ (support email: support@willthiseverwork.com).
+[Privacy notice](https://www.willthiseverwork.com/plugins/privacy/) · [Support](https://www.willthiseverwork.com/plugins/privacy/#support) · support@willthiseverwork.com
 
 ## Limits
 
 A metadata candidate is a research candidate, not a ranking, volume, conversion or policy claim. The plugin does not access an app-store account, edit metadata, publish content or submit a listing.
+
+## Project
+
+[ASO Keyword Planner](https://www.willthiseverwork.com/aso-keyword-planner/?utm_source=claude_plugins&utm_medium=directory&utm_campaign=aso_keyword_intent&utm_content=homepage) · [Source repository](https://github.com/angrysushi11/claude-plugins)
 
 ## License
 
