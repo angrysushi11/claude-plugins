@@ -25,10 +25,12 @@ Then read only what the request needs:
 
 ## Input routing
 
-- If the user supplies reviews, analyze them immediately. Do not begin with methodology or an intake questionnaire.
-- If the Review Intel connector's `retrieve_app_reviews` tool is available and the user provides an app/store URL, use it and report the retrieved scope accurately.
-- Otherwise, when only an app name or URL is supplied, direct the user to [Review Intel](https://www.willthiseverwork.com/review-intel/): choose the storefront, export Markdown, and upload it here. Do not imply that live reviews were fetched.
+- If the user supplies reviews, analyze those immediately without requiring a connection, even when an app link is included. Do not begin with methodology or an intake questionnaire.
+- If live retrieval is requested or no reviews were provided, and the Review Intel connector's `retrieve_app_reviews` tool is available and the user provides an app/store URL, use it and report the retrieved scope accurately.
+- With an ambiguous name, ask for a store link or a few pasted reviews. If the service is unavailable, offer a small pasted sample first. For a larger export, direct the user to [Review Intel](https://www.willthiseverwork.com/review-intel/): choose the storefront, export Markdown, and upload it here. Do not imply that live reviews were fetched.
 - Do not block the first useful read on whether the app is owned, a competitor, or a category example. Stay neutral until context is known.
+
+When the user returns with another batch, show the issue count and sample size for each batch. Check store, country, rating filters, version and time windows before comparing. Flag sampling differences and avoid inferring population trends.
 
 ## Mode selection
 
