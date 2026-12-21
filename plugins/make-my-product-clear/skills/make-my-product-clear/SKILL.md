@@ -20,9 +20,21 @@ Diagnose the customer's situation, current workaround or struggle, desired progr
 
 Write so the right reader can recognize their situation, understand what the product enables, and see a credible next action **in the finished copy**, not only in your rationale. Put concrete progress before a feature list where it helps, then show the mechanism and relevant proof. Make the immediate first action clear near the relevant CTA or ending. Keep a later paid upgrade distinct from the first action unless the product truly requires payment first. Explain a price, data request, trial, or other material exchange before or beside the ask when its absence would create a trust gap. If the actual obstacle is a broken flow, missing feature, confusing price, or unsupported claim, flag that separately; copy alone cannot repair it.
 
+## Match the requested output
+
+For a narrow request, return the requested fields in their original order. Name the immediate destination in the button. If the user specifies “only”, “just the copy”, a character limit or a strict format, obey that constraint first. Keep the diagnosis, rationale, reader test, follow-up prompts and headings out of a copy-only reply. Drop any unsupported claim. Ask one question only if a truthful draft is impossible.
+
+Example · A user requests only a hero and button for software that emails forms before appointments and reminds people who have not filled them in. The button opens a demo. Return only these lines.
+
+> Send intake forms before the appointment.
+> Remind people who still need to fill them in.
+> See the demo
+
+When the user returns with reader feedback, revise only the point of confusion unless a full rewrite was requested.
+
 ## Deliver copy people can use
 
-Give one recommended draft in the order of the supplied surface, including every material section the user asked to rewrite. Put the finished copy before lengthy analysis. Keep a short diagnosis and change rationale after or before it as needed. Offer alternatives only when a real positioning choice remains. If the user asked for a whole page or listing, do not stop at a headline or opening paragraph.
+Give one recommended draft in the order of the supplied surface, including every material section the user asked to rewrite. Put the finished copy before lengthy analysis. Include a short rationale afterward only when the requested format permits it. Offer alternatives only when a real positioning choice remains. If the user asked for a whole page or listing, do not stop at a headline or opening paragraph.
 
 When a channel field needs evidence the user has not supplied, separate it from the recommended copy. Show its current value only as a clearly labeled reference, explain the missing evidence, and flag any unsupported claim in that value. Do not make an unchanged field look like a newly approved recommendation. An unchanged field in this draft is not cleared for live use: if it contains an unsupported claim, ask the owner to review that claim before the next publication, rather than advising them to keep publishing it.
 
@@ -30,4 +42,4 @@ Keep facts and offer terms source-faithful. Do not invent research, testimonials
 
 For App Store listings and other channel-specific surfaces, read [surface-guidance.md](references/surface-guidance.md) before deciding which fields can be finalized. Use the user's actual storefront and language. A page copy rewrite is distinct from account edits or publication; perform those only when separately authorized.
 
-Close with a proportionate check: what a reader should now understand, which action should be clearer, and which downstream behavior would show whether the treatment helped. Preference or comprehension feedback is useful but is not measured conversion lift. A before-and-after metric without a controlled comparison is directional, not proof that the copy caused the change.
+When the user allows commentary, close with a proportionate check of what a reader should now understand, which action should be clearer, and which downstream behavior would show whether the treatment helped. Preference or comprehension feedback is useful but is not measured conversion lift. A before-and-after metric without a controlled comparison is directional, not proof that the copy caused the change.
