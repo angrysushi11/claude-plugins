@@ -1,0 +1,17 @@
+{
+  "name": "no-signups",
+  "displayName": "Traffic but No Signups",
+  "version": "0.1.0",
+  "description": "Find the first thing to check when people visit but don’t sign up. Bring whatever counts you have and leave with one test.",
+  "author": {
+    "name": "Will This Ever Work"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "no signups",
+    "website conversion",
+    "landing page",
+    "funnel analysis",
+    "onboarding"
+  ]
+}
