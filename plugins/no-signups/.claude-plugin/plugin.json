@@ -13,5 +13,13 @@
     "landing page",
     "funnel analysis",
     "onboarding"
-  ]
+  ],
+  "repository": "https://github.com/angrysushi11/claude-plugins",
+  "homepage": "https://github.com/angrysushi11/claude-plugins/tree/main/plugins/no-signups",
+  "metadata": {
+    "links": {
+      "privacyPolicy": "https://github.com/angrysushi11/claude-plugins/tree/main/plugins/no-signups#privacy-and-support",
+      "support": "https://github.com/angrysushi11/claude-plugins/tree/main/plugins/no-signups#privacy-and-support"
+    }
+  }
 }
