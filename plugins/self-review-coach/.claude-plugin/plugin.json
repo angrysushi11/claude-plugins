@@ -1,0 +1,25 @@
+{
+  "name": "self-review-coach",
+  "displayName": "Performance Self-Review Coach",
+  "version": "0.1.2",
+  "description": "Turn rough work notes into a credible performance review. Separate your decisions from team results and find the evidence you still need.",
+  "author": {
+    "name": "Will This Ever Work"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "performance review",
+    "self evaluation",
+    "promotion case",
+    "weekly wins",
+    "brag document"
+  ],
+  "repository": "https://github.com/angrysushi11/claude-plugins",
+  "homepage": "https://github.com/angrysushi11/claude-plugins/tree/main/plugins/self-review-coach",
+  "metadata": {
+    "links": {
+      "privacyPolicy": "https://github.com/angrysushi11/claude-plugins/tree/main/plugins/self-review-coach#privacy-and-support",
+      "support": "https://github.com/angrysushi11/claude-plugins/tree/main/plugins/self-review-coach#privacy-and-support"
+    }
+  }
+}
