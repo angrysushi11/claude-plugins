@@ -26,9 +26,9 @@ Use `app_search`, `informational`, `ambiguous`, or `out_of_category` for `Label`
 
 ## Check the input and output
 
-For a CSV export, read only the original `Keyword` or `keyword` column. Ask which column contains the keywords if the mapping is unclear. Keep the original order, duplicate rows, punctuation, spacing, and spelling, including commas inside quoted keywords.
+A short pasted list is sufficient. For a CSV export, read only the original `Keyword` or `keyword` column. Ask which column contains the keywords if the mapping is unclear. Keep the original order, duplicate rows, punctuation, spacing, and spelling, including commas inside quoted keywords.
 
-Before returning results, verify that the header matches the eight columns above in order and that each row has eight fields. Compare the returned keywords with the input in order. Check that the number of rows matches the processed range and that the bucket counts sum to that number. Correct any mismatch before responding.
+Before returning results, verify that the header matches the eight columns above in order and that each row has eight fields. Compare the returned keywords with the input in order. Check that the number of rows matches the processed range and that the bucket counts sum to that number. Correct any mismatch before responding. Report both raw row count and distinct exact keyword count in the summary. A repeated keyword is another input row and gives no additional evidence of demand. Preserve duplicate rows even if they receive the same label. If a prior batch is supplied, report changed decisions separately after the counts. For duplicate matches use the occurrence number within the exact phrase. Keep the table schema unchanged. Offer one metadata candidate and one exclusion when the evidence supports them.
 
 ## Boundaries
 
