@@ -1,6 +1,6 @@
 ---
 name: make-my-product-clear
-description: Rewrite an existing product page, app listing, or product description so customers understand why it matters and what to do next, while preserving supported claims.
+description: Improve existing landing page copy, a confusing homepage, hero headline, CTA, product description or App Store listing. Use for requests like nobody gets what we do, rewrite this hero or make this page clearer. Use for rewrite the hero and button only. Skip blank-page strategy, funnel diagnosis without copy and visual-only redesigns.
 ---
 
 # Make My Product Clear
