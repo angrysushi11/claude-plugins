@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Claude plugins from Will This Ever Work by Dasha Antonova (DoubleDash).",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "plugins": [
     {
@@ -32,7 +32,7 @@
     {
       "name": "review-intelligence",
       "source": "./plugins/review-intelligence",
-      "description": "See what people love, hate and wish worked differently in apps they already use, with the App Store and Google Play reviews behind it."
+      "description": "Analyze the app reviews you supply. See what to fix first, what customers value and which claims the evidence supports."
     }
   ]
 }
