@@ -1,7 +1,7 @@
 {
   "name": "app-growth-calculator",
   "displayName": "App Growth Calculator",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Test whether a subscription app's paid growth pays back, what input must improve, and whether cash can cover the wait.",
   "author": {
     "name": "Dasha Antonova"
@@ -13,5 +13,10 @@
     "cash runway",
     "app benchmarks"
   ],
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "homepage": "https://www.willthiseverwork.com/app-growth-calculator/",
+  "privacyPolicyUrl": "https://www.willthiseverwork.com/app-growth-calculator/privacy/",
+  "supportUrl": "https://www.willthiseverwork.com/app-growth-calculator/support/",
+  "termsOfServiceUrl": "https://www.willthiseverwork.com/app-growth-calculator/terms/",
+  "repository": "https://github.com/angrysushi11/claude-plugins"
 }
