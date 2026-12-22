@@ -4,13 +4,13 @@ Five Claude plugins by Dasha Antonova (DoubleDash). Each folder under `plugins/`
 
 | Plugin | Name | Version | What it does |
 | --- | --- | --- | --- |
-| [ASO Keyword Sorter](plugins/aso-keyword-intent) | `aso-keyword-intent` | 0.1.3 | Sort keyword lists into App Store candidates, content topics and keywords to drop. |
+| [ASO Keyword Sorter](plugins/aso-keyword-intent) | `aso-keyword-intent` | 0.1.4 | Sort keyword lists into App Store candidates, content topics and keywords to drop. |
 | [Job Interview Story Coach](plugins/interview-story-coach) | `interview-story-coach` | 0.1.2 | Build truthful interview stories from a job description and practise role-specific interviews. |
-| [Make My Product Clear](plugins/make-my-product-clear) | `make-my-product-clear` | 0.1.2 | Rewrite existing product pages, app listings, and product descriptions so customers see why the product matters and what to do next. |
-| [App Growth Calculator](plugins/app-growth-calculator) | `app-growth-calculator` | 0.1.3 | Test whether a subscription app's paid growth pays back, what input must improve, and whether cash can cover the wait; retrieve scoped Meta acquisition references. |
-| [Review Intelligence](plugins/review-intelligence) | `review-intelligence` | 0.3.4 | Analyze public app reviews to see what people love, hate, and wish worked differently before deciding what to build, improve, test, or say. |
+| [Make My Product Clear](plugins/make-my-product-clear) | `make-my-product-clear` | 0.1.4 | Rewrite existing product pages, app listings, and product descriptions so customers see why the product matters and what to do next. |
+| [App Growth Calculator](plugins/app-growth-calculator) | `app-growth-calculator` | 0.1.4 | Test whether a subscription app's paid growth pays back, what input must improve, and whether cash can cover the wait; retrieve scoped Meta acquisition references. |
+| [App Review Intel](plugins/review-intelligence) | `review-intelligence` | 0.4.0 | Analyze supplied review text, trace findings to review IDs and decide what to improve or test. |
 
-App Growth Calculator and Review Intelligence each include a remote MCP connector hosted at willthiseverwork.com. The other three are instructions-only skills that send nothing to an external service.
+These are repository versions. The Claude Directory may serve earlier releases while it reviews updates. App Growth Calculator includes a remote MCP connector. The other four marketplace packages contain instructions only. App Review Intel 0.4.0 removes live retrieval. Paste review text or selected rows from an export to start.
 
 ## Install in Claude Code
 
