@@ -24,7 +24,7 @@ Capture available metadata:
 - rating and version fields;
 - whether this is a latest, visible, selected, filtered, owner-supplied, competitor, or unknown sample.
 
-An exported count describes this retrieved sample, not the app's total reviews or a representative population.
+An exported count describes this supplied sample, not the app's total reviews or a representative population.
 
 ## 3. Assign stable Review IDs
 
@@ -32,7 +32,7 @@ Use an existing unique review ID when one is present. Otherwise assign IDs befor
 
 - One source file: `R001`, `R002`, … in source order.
 - Multiple source files: `F1-R001`, `F1-R002`, `F2-R001`, …; keep a stable file-to-prefix map.
-- Connector results: use the connector's stable ID when available; otherwise use `S1-R001` by source batch.
+- For a pasted batch, keep supplied review IDs. If absent, assign stable IDs in source order. Never use a reviewer name as an ID.
 
 Never renumber IDs after deduplication or exclusion. Reuse the same IDs throughout the conversation. Cite representative evidence as `[R014, R087]`, with short verbatim quotes where useful.
 
@@ -70,7 +70,7 @@ When parsed or analyzed reviews are fewer than supplied or declared reviews, war
 
 If the declared and actually present counts disagree, say so. Do not silently use the larger number. If the denominator is unknown, do not report percentages.
 
-A paste or upload may say it contains only part of an export, for example: “Only the newest 150 of the 450 exported reviews are included.” Treat that as a coverage warning even when every included review was analyzed. Say it in the first lines of the answer (“Based on the newest 150 of 450 exported reviews.”), use the included count as the denominator, and do not describe the included reviews with the export header's rating distribution or date range, which cover the full export.
+The supplied text may say it contains only part of an export, for example: “Only the newest 150 of the 450 exported reviews are included.” Treat that as a coverage warning even when every included review was analyzed. Say it in the first lines of the answer (“Based on the newest 150 of 450 exported reviews.”), use the included count as the denominator, and do not describe the included reviews with the export header's rating distribution or date range, which cover the full export.
 
 ## 6. Compute before estimating
 
