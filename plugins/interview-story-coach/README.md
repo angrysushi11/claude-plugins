@@ -1,38 +1,18 @@
 # Job Interview Story Coach
 
-![Job Interview Story Coach icon](assets/icon.svg)
+Start with the job description and a few notes about work you’ve done. The coach helps you find a real example for each requirement, separate your contribution from the team’s results, and prepare an honest answer about any gaps.
 
-Prepare for an interview in two stages: recover truthful, role-relevant experience into a story bank, then practise one question at a time with focused feedback. It adapts to the role, seniority, interview stage, and business model.
+## Try it
 
-## What it does
+- “Here’s the job description and my resume. Which stories should I prepare for the hiring manager?”
+- “Help me explain a decision I made as a team lead. Ask one question at a time.”
+- “Run a mock interview for this role. After each answer, tell me what was convincing and what I left unclear.”
 
-- Build interview stories
-- Prepare honest gap answers
-- Run adaptive mock interviews
+If you don’t have a metric, describe what changed and how you know. The coach won’t invent a result. It can help you practice, but it cannot predict the hiring decision or contact an employer.
 
-Each requirement in the job description is mapped to direct, bounded, adjacent, proposed or missing evidence. The coach never turns a possibility into a fact, keeps your own decisions separate from team results, and helps you answer honestly where experience is missing.
+## Privacy and support
 
-## How to use it
-
-Start with the job description. A CV, application answers, notes, an interview invitation or earlier feedback help but are optional. For example:
-
-- "Use this job description to help me find real examples and prepare interview answers. Ask one question at a time."
-- "Use this job description and my CV to identify the experience I should recover for the interview, without inventing anything."
-- "Run a hiring-manager mock interview for this role, one question at a time, and give me actionable feedback after each answer."
-
-## What is inside
-
-The `interview-story-coach` skill and three reference files: case building, practice and feedback, and a fictional worked example used only as a format aid.
-
-## Data and privacy
-
-The plugin is instructions only. It has no server, connector, account, database or telemetry, and it sends nothing to Will This Ever Work. Claude processes the job description, CV, notes and practice answers you provide under your Claude account's terms and privacy settings. Share only information you are entitled to share, and leave out credentials, financial or government identifiers and confidential material the task does not need.
-
-Privacy notice and support: https://www.willthiseverwork.com/plugins/privacy/ (support email: support@willthiseverwork.com).
-
-## Limits
-
-This is coaching, not a promise of an interview outcome. It does not research employers, submit applications, contact anyone or make decisions for you.
+Claude processes the material you share under your account settings. Remove personal identifiers and confidential details first. The plugin has no external service, storage, or analytics and sends nothing to the publisher. The listing includes privacy and support details.
 
 ## License
 

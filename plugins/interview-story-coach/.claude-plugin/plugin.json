@@ -1,7 +1,7 @@
 {
   "name": "interview-story-coach",
   "displayName": "Job Interview Story Coach",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Build truthful interview stories from a job description and practise role-specific interviews.",
   "author": {
     "name": "DoubleDash"
