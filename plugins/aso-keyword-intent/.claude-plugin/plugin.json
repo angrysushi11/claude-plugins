@@ -1,7 +1,7 @@
 {
   "name": "aso-keyword-intent",
   "displayName": "ASO Keyword Sorter",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Sort a raw keyword list into App Store listing candidates, content topics and keywords to drop, with the reason for each.",
   "author": {
     "name": "DoubleDash"
@@ -13,5 +13,11 @@
     "SEO",
     "mobile apps"
   ],
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "metadata": {
+    "links": {
+      "privacyPolicy": "https://www.willthiseverwork.com/plugins/privacy/",
+      "support": "https://www.willthiseverwork.com/plugins/privacy/#support"
+    }
+  }
 }
